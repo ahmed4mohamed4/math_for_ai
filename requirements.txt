@@ -2,3 +2,5 @@ numpy
 matplotlib
 notebook
 ipykernel
+pandas
+seaborn
