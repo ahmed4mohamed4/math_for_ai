@@ -1,2 +1,6 @@
+# env and config
 .venv
 .vscode
+
+# PDFs
+*.pdf
